@@ -1,0 +1,37 @@
+# macOS / editor
+.DS_Store
+
+# Local secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Large FEC bulk downloads and derived working files
+data/raw/indiv*/
+data/raw/fec/
+data/raw/fec_contributions_raw.json
+data/cache/
+data/archive/
+data/figures/
+
+# Generated clean outputs; rebuild from the SQL/Python pipeline.
+data/clean/*.csv
+data/clean/*.zip
+data/clean/*.json
+!data/clean/.gitkeep
+!data/clean/MANIFEST.json
+!data/clean/scorecards/
+!data/clean/scorecards/*.csv
+
+# Local analysis and presentation artifacts
+visualizations/*.png
+*.numbers
+.Rhistory
+.RData
+
+# Local runtime artifacts
+*.log

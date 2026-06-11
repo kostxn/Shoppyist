@@ -1,0 +1,71 @@
+canonical_company,alias,polarity,active,source,reason
+Walmart,walmart stores,positive,true,seed,Legacy corporate name
+Walmart,wal mart,positive,true,seed,Space variant
+Walmart,wal-mart,positive,true,seed,Hyphen variant
+Alphabet,google,positive,true,seed,Alphabet trades publicly as Google
+CVS Health,cvs caremark,positive,true,pac_subsidiary,Legacy PAC registration name before 2014 rebrand
+CVS Health,cvs caremark corp,positive,true,pac_subsidiary,Full legacy legal name in older FEC committee filings
+CVS Health,caremark rx,positive,true,pac_subsidiary,Pre-merger subsidiary name in some PAC records
+General Motors,general motors llc,positive,true,pac_subsidiary,LLC suffix variant in FEC PAC filings
+Ford Motor,ford motor company,positive,true,pac_subsidiary,Full legal name in FEC committee registration
+State Farm Insurance Cos.,state farm mutual,positive,true,pac_subsidiary,Full mutual-company legal name in PAC filings
+State Farm Insurance Cos.,state farm mutual automobile insurance,positive,true,pac_subsidiary,Unabbreviated legal name in FEC connected_org_name
+Apple,apple inc,positive,true,pac_subsidiary,Full legal name in FEC PAC filings
+Walmart,walmart inc,positive,true,pac_subsidiary,Post-2018 legal name in FEC PAC filings
+Morgan Stanley,morgan stanley smith barney,positive,true,pac_subsidiary,Merged subsidiary name in connected_org_name
+Centene,centene corporation,positive,true,pac_subsidiary,Full legal name in FEC committee registration
+Netflix,netflix inc,positive,true,pac_subsidiary,Full legal name in FEC committee registration
+Amazon,amazoncom,positive,true,seed,Typo / URL-derived string common in FEC filings
+CVS Health,cvs,positive,true,seed,Shortened trade name
+Walgreens Boots Alliance,walgreens,positive,true,seed,Trade name without parent
+The Home Depot,home depot,positive,true,seed,Missing article
+JPMorgan Chase,jp morgan chase,positive,true,seed,Space variant
+JPMorgan Chase,jpmorgan,positive,true,seed,No-space variant
+JPMorgan Chase,jp morgan,positive,true,seed,Abbreviated
+Bank of America,bofa,positive,true,seed,Acronym
+McDonalds,mcdonald,positive,true,seed,Missing trailing s
+Lowe's,lowes,positive,true,seed,Apostrophe dropped
+Meta,facebook,positive,true,seed,Rebranded from Facebook
+Meta,instagram,positive,true,seed,Subsidiary whose employees self-report employer
+Meta,meta platforms,positive,true,manual,Legal name suffix formerly handled by unsafe prefix matching
+Uber,uber technologies,positive,true,manual,Legal name suffix formerly handled by unsafe prefix matching
+CVS,cvs pharmacy,positive,true,manual,Retail pharmacy name formerly handled by unsafe prefix matching
+Samsung,samsung electronics,positive,true,manual,Legal name suffix formerly handled by unsafe prefix matching
+Apple,apple computer,positive,true,manual,Legacy legal name formerly handled by unsafe prefix matching
+Lowe's,lowe's companies,positive,true,manual,Legal name suffix formerly handled by unsafe prefix matching
+Walgreens,walgreens boots alliance,positive,true,manual,Parent legal name formerly handled by unsafe prefix matching
+Walt Disney,disney,positive,true,seed,Shortened trade name
+Disney,walt disney,positive,true,seed,Full legal name variant
+KFC,kofc,negative,true,manual,KOFC (Knights of Columbus) false-positive fuzzy match to KFC
+CBS,bcbs,negative,true,manual,BCBS (Blue Cross Blue Shield) false-positive substring match to CBS
+CBS,cbts,negative,true,manual,CBTS false-positive match to CBS
+ABC,abco,negative,true,manual,ABCO false-positive match to ABC
+Facebook,meta,positive,true,manual,Employees self-report Meta since 2021 rebrand of Facebook
+Facebook,meta platforms,positive,true,manual,Meta Platforms Inc legal name used in FEC filings
+Facebook,instagram,positive,true,manual,Instagram subsidiary employees
+Facebook,whatsapp,positive,true,manual,WhatsApp subsidiary employees
+Facebook,oculus,positive,true,manual,Oculus / Reality Labs subsidiary employees
+Alphabet,youtube,positive,true,manual,YouTube subsidiary employees
+Alphabet,waymo,positive,true,manual,Waymo subsidiary employees
+Alphabet,deepmind,positive,true,manual,DeepMind subsidiary employees
+Alphabet,verily,positive,true,manual,Verily Life Sciences subsidiary employees
+Berkshire Hathaway,geico,positive,true,manual,GEICO subsidiary employees
+Berkshire Hathaway,bnsf,positive,true,manual,BNSF Railway subsidiary employees
+Berkshire Hathaway,dairy queen,positive,true,manual,Dairy Queen subsidiary employees
+Berkshire Hathaway,sees candies,positive,true,manual,See's Candies subsidiary employees
+Berkshire Hathaway,duracell,positive,true,manual,Duracell subsidiary employees
+Walmart,sams club,positive,true,manual,Sam's Club subsidiary employees
+J.P. Morgan Chase,jp morgan chase,positive,true,manual,Space variant with periods stripped
+J.P. Morgan Chase,jpmorgan chase,positive,true,manual,No-period variant common in FEC filings
+J.P. Morgan Chase,jpmorgan,positive,true,manual,Shortened form of JPMorgan
+J.P. Morgan Chase,chase,positive,true,manual,Consumer banking brand employees self-report
+J.P. Morgan Chase,jpm,positive,true,manual,Stock ticker acronym used in FEC filings
+J.P. Morgan Chase,jp morgan,positive,true,manual,Abbreviated investment bank name
+Exxon Mobil,exxonmobil,positive,true,manual,No-space variant common in FEC filings
+Exxon Mobil,exxon,positive,true,manual,Legacy trade name still used by employees
+Goldman Sachs Group,goldman sachs,positive,true,manual,Trade name without Group suffix
+Tesla Motors,tesla,positive,true,manual,Trade name without Motors suffix
+Amazon.com,amazon,positive,true,manual,Trade name without .com suffix
+Disney,walt disney company,positive,true,manual,Full legal name variant
+Home Depot,the home depot,positive,true,manual,Article variant used by some employees
+Disney,twdc enterprises 18,positive,true,manual,FEC connected organization for Disney employee PAC

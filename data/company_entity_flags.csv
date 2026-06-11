@@ -1,0 +1,4 @@
+company,status,successor,scoring_note
+United Technologies,defunct,Raytheon Technologies,Merged with Raytheon in April 2020 to form RTX Corp. Employer strings in FEC data post-2019 are legacy filings or entity mismatches.
+Fannie Mae,gse,,Government-sponsored enterprise under FHFA conservatorship since 2008. Donations reflect DC employee demographics not corporate political posture.
+Freddie Mac,gse,,Government-sponsored enterprise under FHFA conservatorship since 2008. Same caveat as Fannie Mae.
