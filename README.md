@@ -27,6 +27,9 @@ Those outputs are generated files and are intentionally not committed.
 ## Repository Layout
 
 ```text
+analysis/
+  company_volatility_regression.R       Post-pipeline volatility regression and heatmap analysis
+
 data/
   companies.txt                         Company universe
   company_aliases.csv                   Company/employer alias rules
@@ -138,6 +141,36 @@ Build yearly company scores:
 ```bash
 python3 scripts/build_company_scores_by_year.py --source postgres --dbname "${DATABASE_URL:-shoppyist}" --years 2018 2020 2022 2024
 ```
+
+## Optional Volatility Analysis
+
+The `analysis/company_volatility_regression.R` script is a post-pipeline R
+analysis. It reads four final score CSVs, combines them across election cycles,
+creates lagged issue-score changes, runs a volatility regression, and builds a
+heatmap of companies with the largest ideological shifts.
+
+The script expects these files in the R working directory:
+
+```text
+2018_company_final_scores.csv
+2020_company_final_scores.csv
+2022_company_final_scores.csv
+2024_company_final_scores.csv
+```
+
+If using the yearly pipeline outputs directly, copy or rename:
+
+```text
+data/clean/company_scores_by_year/company_scores_2018.csv
+data/clean/company_scores_by_year/company_scores_2020.csv
+data/clean/company_scores_by_year/company_scores_2022.csv
+data/clean/company_scores_by_year/company_scores_2024.csv
+```
+
+to the corresponding `*_company_final_scores.csv` names before running the R
+script.
+
+The R script uses `dplyr`, `readr`, and `ggplot2`.
 
 ## Notes
 
